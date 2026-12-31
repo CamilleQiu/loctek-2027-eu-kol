@@ -728,7 +728,10 @@
       font-weight: 600;
       font-family: inherit;
       cursor: pointer;
+      transition: background 0.15s;
     }
+    .sb-btn:hover { background: var(--blue-dark); }
+    .sb-btn.is-copied { background: #0D6B3E; }
     .sb-btn-ghost {
       appearance: none;
       background: transparent;
@@ -740,6 +743,48 @@
       font-weight: 600;
       font-family: inherit;
       cursor: pointer;
+    }
+    .sb-btn-ghost:hover {
+      border-color: rgba(255, 255, 255, 0.65);
+      color: #FFFFFF;
+    }
+    .side-copy-btn {
+      margin-top: 10px;
+      width: 100%;
+      appearance: none;
+      background: var(--blue);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 4px;
+      padding: 7px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      display: none;
+    }
+    .side-copy-btn.is-visible { display: block; }
+    .side-copy-btn.is-copied { background: #0D6B3E; }
+    .copy-toast {
+      position: fixed;
+      top: 90px;
+      right: 28px;
+      z-index: 60;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 6px;
+      border-left: 3px solid var(--blue);
+      opacity: 0;
+      transform: translateY(-6px);
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .copy-toast.is-show {
+      opacity: 1;
+      transform: translateY(0);
     }
 
     @media (max-width: 1024px) {
@@ -804,7 +849,8 @@
         <div class="topbar-title">乐歌（Loctek）2027 欧洲 KOL Listing · 德国市场 Casting Card</div>
       </div>
       <div class="topbar-right">
-        <button class="btn-outline" id="btn-export-csv" type="button">导出已选清单</button>
+        <button class="btn-outline" id="btn-copy-top" type="button">复制已选名单</button>
+        <button class="btn-outline" id="btn-export-csv" type="button">导出 CSV</button>
         <button class="btn-primary" onclick="window.print()" type="button">打印 / 导出 PDF</button>
       </div>
     </div>
@@ -830,6 +876,7 @@
           预估总均播：<strong id="side-sel-views">0</strong><br/>
           参考报价合计：<strong id="side-sel-budget">—</strong>
         </div>
+        <button class="side-copy-btn" id="side-copy-btn" type="button">一键复制已选名单</button>
       </div>
     </aside>
 
@@ -943,9 +990,11 @@
     </div>
     <div class="sb-actions">
       <button class="sb-btn-ghost" id="sb-clear" type="button">清空</button>
-      <button class="sb-btn" id="sb-export" type="button">导出已选 CSV</button>
+      <button class="sb-btn-ghost" id="sb-export" type="button">导出 CSV</button>
+      <button class="sb-btn" id="sb-copy" type="button">一键复制已选名单</button>
     </div>
   </div>
+  <div class="copy-toast" id="copy-toast">✓ 已复制意向名单，可直接粘贴发送至微信 / 飞书 / 邮件</div>
 
   <script>
     const KOLS = [
@@ -1450,7 +1499,16 @@
       }
     ];
 
+    const STORAGE_KEY = "loctek_2027_de_shortlist_v1";
     const selectedIds = new Set();
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      if (Array.isArray(saved)) saved.forEach(id => { if (KOLS.some(k => k.id === id)) selectedIds.add(id); });
+    } catch (e) {}
+
+    function saveSelection() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...selectedIds])); } catch (e) {}
+    }
 
     function fmtNum(n) {
       if (n >= 1000000) return (n / 1000000).toFixed(2) + "M";
@@ -1611,6 +1669,7 @@
     function toggleSelect(id) {
       if (selectedIds.has(id)) selectedIds.delete(id);
       else selectedIds.add(id);
+      saveSelection();
       updateShortlistUI();
     }
 
@@ -1632,11 +1691,78 @@
       document.getElementById("side-sel-count").textContent = `${count} 位`;
       document.getElementById("side-sel-views").textContent = count ? fmtNum(views) : "0";
       document.getElementById("side-sel-budget").textContent = budgetStr;
+      document.getElementById("side-copy-btn").classList.toggle("is-visible", count > 0);
 
       document.getElementById("sb-count").textContent = count;
       document.getElementById("sb-views").textContent = fmtNum(views);
       document.getElementById("sb-budget").textContent = budgetStr;
       document.getElementById("shortlist-bar").classList.toggle("is-visible", count > 0);
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("copy-toast");
+      el.textContent = msg;
+      el.classList.add("is-show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("is-show"), 2600);
+    }
+
+    function copyShortlist(triggerBtn) {
+      const list = selectedIds.size > 0 ? KOLS.filter(k => selectedIds.has(k.id)) : KOLS;
+      const ytCnt = list.filter(k => k.platKey === "yt").length;
+      const igCnt = list.filter(k => k.platKey === "ig").length;
+      const views = list.reduce((a, b) => a + b.avgViewsNum, 0);
+      const minB = list.reduce((a, b) => a + b.priceMinEur, 0);
+      const maxB = list.reduce((a, b) => a + b.priceMaxEur, 0);
+      const budgetStr = minB === maxB ? fmtEur(minB) : `${fmtEur(minB)} – ${fmtEur(maxB)}`;
+      const titleTag = selectedIds.size > 0 ? "意向勾选名单" : "全部推荐名单";
+
+      const lines = [
+        `【乐歌 2027 德国市场 KOL ${titleTag}】`,
+        `共 ${list.length} 位（YouTube ${ytCnt} 位 · Instagram ${igCnt} 位）｜预估单轮总均播 ${fmtNum(views)}｜参考报价合计 ${budgetStr}（视具体交付权益为准）`,
+        ""
+      ];
+      list.forEach((k, idx) => {
+        lines.push(`${idx + 1}. [${k.platform}] ${k.name}（${k.handle}）｜${k.category}｜粉丝 ${k.subsDisplay}｜均播 ${k.avgViewsDisplay}｜ER ${k.erDisplay}｜参考报价 ${k.priceDisplay}`);
+        lines.push(`   主页：${k.profileUrl}`);
+      });
+      const text = lines.join("\n");
+
+      const onSuccess = () => {
+        showToast(selectedIds.size > 0
+          ? `✓ 已复制 ${list.length} 位意向红人名单，可直接粘贴发送`
+          : `✓ 当前未勾选，已复制全部 ${list.length} 位红人名单`);
+        if (triggerBtn) {
+          const orig = triggerBtn.dataset.origText || triggerBtn.textContent;
+          triggerBtn.dataset.origText = orig;
+          triggerBtn.textContent = "✓ 已复制";
+          triggerBtn.classList.add("is-copied");
+          setTimeout(() => {
+            triggerBtn.textContent = orig;
+            triggerBtn.classList.remove("is-copied");
+          }, 2200);
+        }
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(onSuccess).catch(() => fallbackCopy(text, onSuccess));
+      } else {
+        fallbackCopy(text, onSuccess);
+      }
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+      cb();
     }
 
     function exportCSV() {
@@ -1669,8 +1795,12 @@
       });
       document.getElementById("sb-clear").addEventListener("click", () => {
         selectedIds.clear();
+        saveSelection();
         updateShortlistUI();
       });
+      document.getElementById("sb-copy").addEventListener("click", e => copyShortlist(e.currentTarget));
+      document.getElementById("side-copy-btn").addEventListener("click", e => copyShortlist(e.currentTarget));
+      document.getElementById("btn-copy-top").addEventListener("click", e => copyShortlist(e.currentTarget));
       document.getElementById("sb-export").addEventListener("click", exportCSV);
       document.getElementById("btn-export-csv").addEventListener("click", exportCSV);
 
