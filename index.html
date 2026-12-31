@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <title>SEVENS · 乐歌 2027 欧洲（德国）KOL Casting Card</title>
   <style>
     :root {
@@ -11,6 +12,7 @@
       --blue-dark: #00238A;
       --ice: #F2F5FC;
       --blue-soft: #C7D8F8;
+      --blue-muted: #D5DFF8;
       --bg: #FFFFFF;
       --surface: #FFFFFF;
       --strip: #F0F2F5;
@@ -213,53 +215,138 @@
     /* Main Column */
     .main-col { min-width: 0; }
 
-    /* Compact Filter Bar */
-    .filter-toolbar {
+    /* Sevens Cobalt Blue Hero Card (Pure Numeric Dimensions + Filters) */
+    .q-hero {
+      background: var(--blue);
+      color: #FFFFFF;
+      border-radius: 6px;
+      padding: 28px 32px 24px;
+      margin-bottom: 42px;
+      scroll-margin-top: 96px;
+    }
+    .q-hero-top {
+      display: grid;
+      grid-template-columns: minmax(190px, 1.1fr) repeat(4, minmax(110px, 1fr));
+      gap: 20px;
+      align-items: end;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+    }
+    .q-big-num {
+      font-size: 64px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      margin: 0 0 6px;
+    }
+    .q-big-unit {
+      font-size: 22px;
+      font-weight: 600;
+      margin-left: 5px;
+      opacity: 0.9;
+    }
+    .q-big-label {
+      font-size: 13px;
+      color: var(--blue-muted);
+      line-height: 1.45;
+    }
+    .q-kpi-val {
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+    .q-kpi-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+    .q-kpi-desc {
+      font-size: 12px;
+      color: var(--blue-muted);
+      line-height: 1.4;
+    }
+    .q-hero-bottom {
+      padding-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .q-filter-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
       flex-wrap: wrap;
-      padding: 12px 16px;
-      margin-bottom: 28px;
-      background: var(--strip-soft);
-      border: 1px solid var(--line-soft);
-      border-radius: 6px;
     }
-    .filter-pills {
+    .q-filter-hint {
+      font-size: 13px;
+      color: var(--blue-muted);
+    }
+    .q-pills {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
     }
-    .f-pill {
+    .q-pill {
       appearance: none;
-      background: #FFFFFF;
-      border: 1px solid var(--line);
-      color: var(--body);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      color: #FFFFFF;
       border-radius: 4px;
-      padding: 5px 12px;
+      padding: 6px 13px;
       font-size: 13px;
       font-weight: 600;
       font-family: inherit;
       cursor: pointer;
       transition: all 0.15s;
     }
-    .f-pill:hover {
-      border-color: var(--blue);
+    .q-pill:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+    .q-pill.is-active {
+      background: #FFFFFF;
       color: var(--blue);
-      background: var(--ice);
+      border-color: #FFFFFF;
+      font-weight: 700;
     }
-    .f-pill.is-active {
-      background: var(--blue);
-      border-color: var(--blue);
-      color: #FFFFFF;
+    .dot-matrix-wrap {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      padding-top: 4px;
     }
-    .filter-count {
+    .dot-group-head {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .dot-group-pct {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .dot-group-name {
       font-size: 13px;
-      color: var(--muted);
-      white-space: nowrap;
+      color: var(--blue-muted);
     }
-    .filter-count strong { color: var(--blue); }
+    .dot-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #FFFFFF;
+    }
+    .dot.is-dim {
+      background: rgba(255, 255, 255, 0.32);
+    }
 
     /* Section Header */
     .sec-block {
@@ -661,13 +748,15 @@
         gap: 20px;
       }
       .side-nav { display: none; }
+      .q-hero-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .dot-matrix-wrap { grid-template-columns: 1fr; }
       .vc-body { grid-template-columns: 1fr; }
     }
 
     @media print {
       .topbar-right,
       .side-nav,
-      .filter-toolbar,
+      .q-pills,
       .btn-select,
       .shortlist-bar {
         display: none !important;
@@ -676,6 +765,10 @@
       .page-shell {
         display: block;
         padding: 16px 0;
+      }
+      .q-hero {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
       }
       .vc-card {
         page-break-inside: avoid;
@@ -722,7 +815,8 @@
     <aside class="side-nav" aria-label="页面目录">
       <div class="side-nav-label">红人目录</div>
       <ul class="toc-list">
-        <li class="toc-item"><a class="toc-link is-active" href="#sec-youtube">YouTube 红人池（10位）</a></li>
+        <li class="toc-item"><a class="toc-link is-active" href="#sec-hero">数据总览</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-youtube">YouTube 红人池（10位）</a></li>
         <li class="toc-item"><a class="toc-link toc-sub" href="#yt-head">头部 500K+（2位）</a></li>
         <li class="toc-item"><a class="toc-link toc-sub" href="#yt-mid">中腰部 100K–500K（6位）</a></li>
         <li class="toc-item"><a class="toc-link toc-sub" href="#yt-tail">垂类高潜 &lt;100K（2位）</a></li>
@@ -741,18 +835,82 @@
 
     <!-- Main Editorial Content -->
     <main class="main-col">
-      <!-- Compact Platform & Category Filter Bar -->
-      <div class="filter-toolbar">
-        <div class="filter-pills" id="filter-pills">
-          <button class="f-pill is-active" data-filter="all" type="button">全部（14）</button>
-          <button class="f-pill" data-filter="yt" type="button">YouTube（10）</button>
-          <button class="f-pill" data-filter="ig" type="button">Instagram（4）</button>
-          <button class="f-pill" data-filter="tech" type="button">科技评测（7）</button>
-          <button class="f-pill" data-filter="info" type="button">行业资讯 · AI/职场（5）</button>
-          <button class="f-pill" data-filter="photo" type="button">摄影剪辑（2）</button>
+      <!-- Top Numeric KPI Hero Card (Pure Data Dimensions) -->
+      <section class="q-hero" id="sec-hero">
+        <div class="q-hero-top">
+          <div>
+            <div class="q-big-num tnum"><span id="hero-count">14</span><span class="q-big-unit">位</span></div>
+            <div class="q-big-label">德国市场推荐 KOL<br/>按平台分组 · 按量级降序</div>
+          </div>
+          <div>
+            <div class="q-kpi-val tnum" id="hero-subs">3.91M</div>
+            <div class="q-kpi-title">累计覆盖粉丝</div>
+            <div class="q-kpi-desc" id="hero-subs-sub">YT 3.27M · IG 639K</div>
+          </div>
+          <div>
+            <div class="q-kpi-val tnum" id="hero-views">1.54M+</div>
+            <div class="q-kpi-title">单轮预估均播</div>
+            <div class="q-kpi-desc" id="hero-views-sub">YT 1.29M · IG 250K</div>
+          </div>
+          <div>
+            <div class="q-kpi-val tnum" id="hero-er">4.55%</div>
+            <div class="q-kpi-title">平均互动率</div>
+            <div class="q-kpi-desc">区间 3.09% – 7.29%</div>
+          </div>
+          <div>
+            <div class="q-kpi-val tnum" id="hero-split">10 : 4</div>
+            <div class="q-kpi-title">平台配比</div>
+            <div class="q-kpi-desc">YouTube · Instagram</div>
+          </div>
         </div>
-        <div class="filter-count tnum">当前展示 <strong id="visible-count">14</strong> 位红人</div>
-      </div>
+
+        <div class="q-hero-bottom">
+          <div class="q-filter-row">
+            <span class="q-filter-hint">按平台 / 垂类筛选下方红人卡片</span>
+            <div class="q-pills" id="filter-pills">
+              <button class="q-pill is-active" data-filter="all" type="button">全部（14）</button>
+              <button class="q-pill" data-filter="yt" type="button">YouTube（10）</button>
+              <button class="q-pill" data-filter="ig" type="button">Instagram（4）</button>
+              <button class="q-pill" data-filter="tech" type="button">科技评测（7）</button>
+              <button class="q-pill" data-filter="info" type="button">行业资讯 · AI/职场（5）</button>
+              <button class="q-pill" data-filter="photo" type="button">摄影剪辑（2）</button>
+            </div>
+          </div>
+
+          <div class="dot-matrix-wrap">
+            <div>
+              <div class="dot-group-head">
+                <span class="dot-group-pct tnum">50%</span>
+                <span class="dot-group-name">科技评测（7位）</span>
+              </div>
+              <div class="dot-grid">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span>
+              </div>
+            </div>
+            <div>
+              <div class="dot-group-head">
+                <span class="dot-group-pct tnum">36%</span>
+                <span class="dot-group-name">行业资讯 · AI/职场（5位）</span>
+              </div>
+              <div class="dot-grid">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span>
+              </div>
+            </div>
+            <div>
+              <div class="dot-group-head">
+                <span class="dot-group-pct tnum">14%</span>
+                <span class="dot-group-name">摄影剪辑（2位）</span>
+              </div>
+              <div class="dot-grid">
+                <span class="dot"></span><span class="dot"></span>
+                <span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <!-- YOUTUBE CASTING CARDS -->
       <section class="sec-block" id="sec-youtube">
@@ -1409,7 +1567,7 @@
     }
 
     function applyFilter(filter) {
-      document.querySelectorAll("#filter-pills .f-pill").forEach(btn => {
+      document.querySelectorAll("#filter-pills .q-pill").forEach(btn => {
         btn.classList.toggle("is-active", btn.dataset.filter === filter);
       });
 
@@ -1426,9 +1584,28 @@
         }
       });
 
-      document.getElementById("visible-count").textContent = visibleKols.length;
-      document.getElementById("sec-youtube").style.display = visibleKols.some(k => k.platKey === "yt") ? "" : "none";
-      document.getElementById("sec-instagram").style.display = visibleKols.some(k => k.platKey === "ig") ? "" : "none";
+      const ytList = visibleKols.filter(k => k.platKey === "yt");
+      const igList = visibleKols.filter(k => k.platKey === "ig");
+      document.getElementById("sec-youtube").style.display = ytList.length ? "" : "none";
+      document.getElementById("sec-instagram").style.display = igList.length ? "" : "none";
+
+      const totSubs = visibleKols.reduce((a, b) => a + b.subsNum, 0);
+      const ytSubs = ytList.reduce((a, b) => a + b.subsNum, 0);
+      const igSubs = igList.reduce((a, b) => a + b.subsNum, 0);
+      const totViews = visibleKols.reduce((a, b) => a + b.avgViewsNum, 0);
+      const ytViews = ytList.reduce((a, b) => a + b.avgViewsNum, 0);
+      const igViews = igList.reduce((a, b) => a + b.avgViewsNum, 0);
+      const avgEr = visibleKols.length
+        ? (visibleKols.reduce((a, b) => a + b.erNum, 0) / visibleKols.length).toFixed(2) + "%"
+        : "—";
+
+      document.getElementById("hero-count").textContent = visibleKols.length;
+      document.getElementById("hero-subs").textContent = fmtNum(totSubs);
+      document.getElementById("hero-subs-sub").textContent = `YT ${fmtNum(ytSubs)} · IG ${fmtNum(igSubs)}`;
+      document.getElementById("hero-views").textContent = fmtNum(totViews) + "+";
+      document.getElementById("hero-views-sub").textContent = `YT ${fmtNum(ytViews)} · IG ${fmtNum(igViews)}`;
+      document.getElementById("hero-er").textContent = avgEr;
+      document.getElementById("hero-split").textContent = `${ytList.length} : ${igList.length}`;
     }
 
     function toggleSelect(id) {
@@ -1481,7 +1658,7 @@
     }
 
     function bindEvents() {
-      document.querySelectorAll("#filter-pills .f-pill").forEach(btn => {
+      document.querySelectorAll("#filter-pills .q-pill").forEach(btn => {
         btn.addEventListener("click", () => applyFilter(btn.dataset.filter));
       });
       document.addEventListener("click", e => {
@@ -1497,7 +1674,7 @@
       document.getElementById("sb-export").addEventListener("click", exportCSV);
       document.getElementById("btn-export-csv").addEventListener("click", exportCSV);
 
-      const sections = document.querySelectorAll(".sec-block");
+      const sections = document.querySelectorAll(".q-hero, .sec-block");
       const navLinks = document.querySelectorAll(".toc-link");
       const obs = new IntersectionObserver(entries => {
         entries.forEach(entry => {
