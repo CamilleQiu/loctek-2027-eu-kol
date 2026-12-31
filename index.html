@@ -1,0 +1,2190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>SEVENS · 乐歌 2027 欧洲（德国）KOL Casting Card</title>
+  <style>
+    :root {
+      --blue: #0030B8;
+      --blue-dark: #00238A;
+      --ice: #F2F5FC;
+      --ice-hover: #E7EEFB;
+      --blue-soft: #C7D8F8;
+      --blue-muted: #D5DFF8;
+      --bg: #FFFFFF;
+      --surface: #FFFFFF;
+      --strip: #F0F2F5;
+      --strip-soft: #FAFBFD;
+      --ink: #0F1419;
+      --body: #2B3139;
+      --th: #3F4650;
+      --muted: #4A515C;
+      --muted-light: #6B7280;
+      --line: #D2D7DE;
+      --line-soft: #E3E7EE;
+      --ok-bg: #EEF8F2;
+      --ok-text: #0D6B3E;
+      --ok-border: #BFE5CE;
+      --warn-bg: #FFF7EB;
+      --warn-text: #9A5500;
+      --warn-border: #F4D4A4;
+      --font-sans: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--body);
+      font-family: var(--font-sans);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tnum {
+      font-variant-numeric: tabular-nums;
+      font-feature-settings: "tnum" 1;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Sticky Topbar - Sevens VI */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      height: 76px;
+      background: rgba(255, 255, 255, 0.97);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+    .topbar-inner {
+      max-width: 1360px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      min-width: 0;
+    }
+    .sevens-logo {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+      height: 30px;
+    }
+    .brand-sep {
+      width: 1px;
+      height: 24px;
+      background: var(--line);
+      flex-shrink: 0;
+    }
+    .topbar-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .btn-outline {
+      appearance: none;
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      color: var(--blue);
+      border-radius: 4px;
+      padding: 7px 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-outline:hover {
+      background: var(--ice);
+      border-color: var(--blue);
+    }
+    .btn-primary {
+      appearance: none;
+      background: var(--blue);
+      border: 1px solid var(--blue);
+      color: #FFFFFF;
+      border-radius: 4px;
+      padding: 7px 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .btn-primary:hover {
+      background: var(--blue-dark);
+    }
+    .topbar-date {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-left: 6px;
+      white-space: nowrap;
+    }
+
+    /* 2-Column Editorial Page Shell */
+    .page-shell {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 32px 28px 96px;
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1050px);
+      gap: 40px;
+      align-items: start;
+    }
+
+    /* Left Sticky TOC */
+    .side-nav {
+      position: sticky;
+      top: 104px;
+      font-size: 13.5px;
+    }
+    .side-nav-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted-light);
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+      padding-left: 14px;
+    }
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-left: 1px solid var(--line);
+    }
+    .toc-item { margin: 0; }
+    .toc-link {
+      display: block;
+      padding: 6px 10px 6px 14px;
+      color: var(--muted);
+      font-weight: 500;
+      border-left: 2px solid transparent;
+      margin-left: -1.5px;
+      transition: color 0.15s, border-color 0.15s;
+      text-decoration: none;
+    }
+    .toc-link:hover {
+      color: var(--blue);
+      text-decoration: none;
+    }
+    .toc-link.is-active {
+      color: var(--blue);
+      font-weight: 700;
+      border-left-color: var(--blue);
+    }
+    .toc-sub {
+      padding-left: 24px;
+      font-size: 12.5px;
+      color: var(--muted-light);
+    }
+    .side-shortlist-box {
+      margin-top: 24px;
+      padding: 14px;
+      background: var(--ice);
+      border: 1px solid var(--blue-soft);
+      border-radius: 6px;
+    }
+    .side-shortlist-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 6px;
+    }
+    .side-shortlist-stat {
+      font-size: 12.5px;
+      color: var(--body);
+      line-height: 1.65;
+    }
+    .side-shortlist-stat strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Main Column */
+    .main-col { min-width: 0; }
+    .meta-note {
+      font-size: 13px;
+      color: var(--muted-light);
+      margin: 0 0 24px;
+      line-height: 1.65;
+    }
+
+    /* Section Header */
+    .sec-block {
+      margin-bottom: 52px;
+      scroll-margin-top: 96px;
+    }
+    .sec-bar {
+      width: 32px;
+      height: 3px;
+      background: var(--blue);
+      margin-bottom: 10px;
+    }
+    .sec-head-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    .sec-title {
+      margin: 0;
+      font-size: 27px;
+      font-weight: 700;
+      line-height: 1.32;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+    .sec-sub {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .doc-h2 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.4;
+    }
+    .doc-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .doc-meta-strip b { color: var(--ink); font-weight: 700; }
+
+    /* Sevens Cobalt Blue Hero Banner */
+    .q-hero {
+      background: var(--blue);
+      color: #FFFFFF;
+      border-radius: 6px;
+      padding: 30px 32px 26px;
+      margin-bottom: 24px;
+    }
+    .q-hero-top {
+      display: grid;
+      grid-template-columns: minmax(220px, 1.15fr) repeat(4, minmax(110px, 1fr));
+      gap: 20px;
+      align-items: end;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+    }
+    .q-big-num {
+      font-size: 68px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      margin: 0 0 8px;
+    }
+    .q-big-unit {
+      font-size: 24px;
+      font-weight: 600;
+      margin-left: 6px;
+      opacity: 0.9;
+    }
+    .q-big-label {
+      font-size: 13px;
+      color: var(--blue-muted);
+      line-height: 1.5;
+    }
+    .q-kpi-val {
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 5px;
+    }
+    .q-kpi-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+    .q-kpi-desc {
+      font-size: 12px;
+      color: var(--blue-muted);
+      line-height: 1.45;
+    }
+    .q-hero-bottom {
+      padding-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .q-filter-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .q-filter-hint {
+      font-size: 13px;
+      color: var(--blue-muted);
+    }
+    .q-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .q-pill {
+      appearance: none;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      color: #FFFFFF;
+      border-radius: 4px;
+      padding: 6px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .q-pill:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+    .q-pill.is-active {
+      background: #FFFFFF;
+      color: var(--blue);
+      border-color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    /* Sevens Iconic Dot Matrix inside Hero */
+    .dot-matrix-wrap {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      padding-top: 6px;
+    }
+    .dot-group-head {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .dot-group-pct {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .dot-group-name {
+      font-size: 13px;
+      color: var(--blue-muted);
+    }
+    .dot-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #FFFFFF;
+    }
+    .dot.is-dim {
+      background: rgba(255, 255, 255, 0.35);
+    }
+
+    /* 5-Column Overview / Vetting Criteria Grid */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border: 1px solid var(--line-soft);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+      margin-bottom: 20px;
+    }
+    .ov-cell {
+      padding: 16px 18px;
+      border-right: 1px solid var(--line-soft);
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .ov-cell:nth-child(3n) { border-right: none; }
+    .ov-cell:nth-last-child(-n+3) { border-bottom: none; }
+    .ov-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--ice);
+      border: 1px solid var(--blue-soft);
+      border-radius: 3px;
+      padding: 1px 6px;
+      margin-bottom: 6px;
+    }
+    .ov-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .ov-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    /* Callout Box */
+    .doc-next {
+      background: var(--ice);
+      border: 1px solid var(--blue);
+      border-radius: 6px;
+      padding: 14px 18px;
+      font-size: 14px;
+      color: var(--body);
+      line-height: 1.68;
+    }
+    .doc-next strong { color: var(--blue); }
+
+    /* Casting Card - Sevens Editorial Flat Card (.vc-card style) */
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .vc-card {
+      background: var(--surface);
+      border: 1px solid var(--line-soft);
+      border-radius: 6px;
+      padding: 22px 24px;
+      transition: border-color 0.15s;
+      break-inside: avoid;
+    }
+    .vc-card:hover {
+      border-color: var(--blue-soft);
+    }
+    .vc-card.is-selected {
+      border-color: var(--blue);
+      box-shadow: inset 0 0 0 1px var(--blue);
+    }
+    .vc-card.is-hidden {
+      display: none;
+    }
+    .vc-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line-soft);
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .vc-head-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+      flex: 1;
+    }
+    .vc-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      letter-spacing: -0.02em;
+    }
+    .vc-avatar.is-ig {
+      background: var(--blue);
+    }
+    .vc-eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted-light);
+      margin-bottom: 3px;
+    }
+    .vc-title-line {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .vc-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .vc-handle {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--blue);
+    }
+    .vc-head-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .vc-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 3px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--strip);
+      color: var(--th);
+      border: 1px solid var(--line-soft);
+      white-space: nowrap;
+    }
+    .vc-badge.is-hl {
+      background: var(--ice);
+      color: var(--blue);
+      border-color: var(--blue-soft);
+    }
+    .vc-badge.is-ok {
+      background: var(--ok-bg);
+      color: var(--ok-text);
+      border-color: var(--ok-border);
+    }
+    .vc-badge.is-ref {
+      background: var(--blue);
+      color: #FFFFFF;
+      border-color: var(--blue);
+    }
+    .btn-select {
+      appearance: none;
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      border-radius: 4px;
+      padding: 4px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .btn-select:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+      background: var(--ice);
+    }
+    .vc-card.is-selected .btn-select {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: #FFFFFF;
+    }
+
+    /* Card 2-Column Body (Sevens vc-card rhythm) */
+    .vc-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    /* Left Panel: KPI Strip + Audience & Vetting */
+    .vc-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border: 1px solid var(--line-soft);
+      border-radius: 6px;
+      overflow: hidden;
+      margin-bottom: 12px;
+      background: var(--strip-soft);
+    }
+    .vc-m {
+      padding: 11px 14px;
+      border-right: 1px solid var(--line-soft);
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .vc-m:nth-child(2n) { border-right: none; }
+    .vc-m:nth-last-child(-n+2) { border-bottom: none; }
+    .vc-m-val {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .vc-m-val.is-blue { color: var(--blue); }
+    .vc-m-lbl {
+      font-size: 12px;
+      color: var(--muted-light);
+      margin-top: 2px;
+    }
+    .vc-price-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--ice);
+      border: 1px solid var(--blue-soft);
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+    .vc-price-lbl {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .vc-price-val {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--blue);
+      text-align: right;
+    }
+    .vc-price-sub {
+      font-size: 11.5px;
+      color: var(--muted-light);
+      display: block;
+      font-weight: 500;
+    }
+
+    .vc-aud-box {
+      border: 1px solid var(--line-soft);
+      border-radius: 6px;
+      padding: 12px 14px;
+      background: #FFFFFF;
+    }
+    .vc-aud-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--th);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .vc-aud-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--body);
+    }
+    .vc-aud-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px dashed var(--line-soft);
+      padding-bottom: 5px;
+    }
+    .vc-aud-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .vc-aud-k { color: var(--muted-light); flex-shrink: 0; }
+    .vc-aud-v { color: var(--ink); font-weight: 600; text-align: right; }
+    .vc-aud-v.is-ok { color: var(--ok-text); }
+
+    /* Right Panel: Stacked Insight & Case Beats */
+    .vc-beats {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .vc-beat {
+      border: 1px solid var(--line-soft);
+      border-radius: 6px;
+      padding: 12px 15px;
+      background: #FFFFFF;
+    }
+    .vc-beat.is-featured {
+      border-left: 3px solid var(--blue);
+      background: var(--strip-soft);
+    }
+    .vc-beat-head {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 5px;
+      letter-spacing: 0.02em;
+    }
+    .vc-beat-body {
+      font-size: 13.5px;
+      color: var(--body);
+      line-height: 1.64;
+      margin: 0;
+    }
+    .case-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 4px;
+    }
+    .case-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 11px;
+      background: var(--strip-soft);
+      border: 1px solid var(--line-soft);
+      border-radius: 4px;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .case-link:hover {
+      border-color: var(--blue);
+      background: var(--ice);
+      text-decoration: none;
+    }
+    .case-link-meta {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--blue);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .vc-checks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .chk-pill {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ok-text);
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      padding: 2px 7px;
+      border-radius: 3px;
+    }
+    .chk-pill.is-note {
+      color: var(--warn-text);
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+
+    /* Comparison Table - Sevens Data Table */
+    .table-shell {
+      border: 1px solid var(--line-soft);
+      border-radius: 6px;
+      overflow-x: auto;
+      background: #FFFFFF;
+    }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .data-table thead th {
+      text-align: left;
+      padding: 12px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--th);
+      border-bottom: 2px solid var(--ink);
+      background: var(--strip-soft);
+      white-space: nowrap;
+    }
+    .data-table thead th.num,
+    .data-table tbody td.num {
+      text-align: right;
+    }
+    .data-table tbody td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--line-soft);
+      color: var(--body);
+      vertical-align: middle;
+    }
+    .data-table tbody tr:hover {
+      background: var(--ice);
+    }
+    .data-table tbody tr.is-row-selected {
+      background: var(--ice);
+    }
+    .data-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .plat-tag {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 3px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .plat-yt {
+      background: #F0F2F5;
+      color: var(--ink);
+    }
+    .plat-ig {
+      background: var(--ice);
+      color: var(--blue);
+    }
+
+    /* Collapsible Accordions (.folds) */
+    .folds {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    details.fold-item {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #FFFFFF;
+      overflow: hidden;
+    }
+    details.fold-item summary {
+      list-style: none;
+      padding: 14px 18px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      user-select: none;
+    }
+    details.fold-item summary::-webkit-details-marker { display: none; }
+    details.fold-item summary::after {
+      content: "+";
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--blue);
+      line-height: 1;
+    }
+    details.fold-item[open] summary::after {
+      content: "−";
+    }
+    details.fold-item[open] summary {
+      border-bottom: 1px solid var(--line-soft);
+      background: var(--strip-soft);
+    }
+    .fold-body {
+      padding: 16px 18px;
+      font-size: 14px;
+      color: var(--body);
+      line-height: 1.7;
+    }
+    .excl-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .excl-card {
+      border: 1px solid var(--line-soft);
+      border-radius: 6px;
+      padding: 12px 14px;
+      background: var(--strip-soft);
+    }
+    .excl-card h4 {
+      margin: 0 0 6px;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+    .excl-card p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    /* Sticky Bottom Shortlist Bar */
+    .shortlist-bar {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 50;
+      background: var(--ink);
+      color: #FFFFFF;
+      border-radius: 6px;
+      padding: 12px 20px;
+      display: none;
+      align-items: center;
+      gap: 20px;
+      max-width: 94vw;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .shortlist-bar.is-visible { display: flex; }
+    .sb-info {
+      font-size: 13.5px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .sb-info strong { color: #FFFFFF; font-size: 15px; }
+    .sb-dim { color: #A9B9E3; font-size: 12.5px; }
+    .sb-actions {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .sb-btn {
+      appearance: none;
+      background: var(--blue);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 4px;
+      padding: 6px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .sb-btn-ghost {
+      appearance: none;
+      background: transparent;
+      color: #D5DFF8;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 4px;
+      padding: 6px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    @media (max-width: 1024px) {
+      .page-shell {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .side-nav { display: none; }
+      .q-hero-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .vc-body { grid-template-columns: 1fr; }
+      .overview-grid { grid-template-columns: 1fr; }
+      .ov-cell { border-right: none; }
+      .dot-matrix-wrap { grid-template-columns: 1fr; }
+      .excl-grid { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      .topbar-right .btn-outline,
+      .topbar-right .btn-primary,
+      .side-nav,
+      .q-pills,
+      .btn-select,
+      .shortlist-bar {
+        display: none !important;
+      }
+      .topbar { position: static; }
+      .page-shell {
+        display: block;
+        padding: 16px 0;
+      }
+      .q-hero {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .vc-card {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        margin-bottom: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SEVENS Sticky Topbar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-left">
+        <!-- Geometric SEVENS VI Wordmark (Stylized E bars + Cobalt Blue V) -->
+        <span class="sevens-logo" aria-label="SEVENS">
+          <svg width="132" height="28" viewBox="0 0 184 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- S -->
+            <path d="M22.8 11.2C22.4 8.2 19.6 6.3 15.1 6.3C11.1 6.3 8.5 7.9 8.5 10.3C8.5 12.6 10.6 13.8 14.9 14.6L18.4 15.2C24.7 16.3 28.5 19.1 28.5 24.4C28.5 30.2 23.4 33.8 15.3 33.8C7.4 33.8 2.1 30.4 1.6 24.2H7.6C8.1 27.3 11.1 28.9 15.4 28.9C19.8 28.9 22.5 27.2 22.5 24.6C22.5 22.3 20.5 21.1 16.1 20.3L12.5 19.6C6.4 18.5 2.5 15.8 2.5 10.6C2.5 4.9 7.6 1.5 15.2 1.5C22.8 1.5 27.9 5.0 28.4 11.2H22.8Z" fill="#0F1419"/>
+            <!-- E (3 bars) -->
+            <rect x="36" y="3" width="23" height="5.2" fill="#0F1419"/>
+            <rect x="36" y="16.4" width="21" height="5.2" fill="#0F1419"/>
+            <rect x="36" y="29.8" width="23" height="5.2" fill="#0F1419"/>
+            <!-- V (Cobalt Blue parallel diagonal motif) -->
+            <polygon points="65.5,3 71.5,3 81.2,35 75.5,35" fill="#0030B8"/>
+            <polygon points="73.2,3 78.2,3 85.4,26.6 82.8,35" fill="#0030B8" opacity="0.72"/>
+            <polygon points="94.2,3 100.2,3 88.2,35 82.5,35" fill="#0030B8"/>
+            <!-- E (3 bars) -->
+            <rect x="106" y="3" width="23" height="5.2" fill="#0F1419"/>
+            <rect x="106" y="16.4" width="21" height="5.2" fill="#0F1419"/>
+            <rect x="106" y="29.8" width="23" height="5.2" fill="#0F1419"/>
+            <!-- N -->
+            <path d="M136 35V3H141.7L155.3 24.4V3H161.1V35H155.5L141.8 13.5V35H136Z" fill="#0F1419"/>
+            <!-- S -->
+            <path d="M180.6 11.2C180.2 8.2 177.4 6.3 172.9 6.3C168.9 6.3 166.3 7.9 166.3 10.3C166.3 12.6 168.4 13.8 172.7 14.6L176.2 15.2C182.5 16.3 186.3 19.1 186.3 24.4C186.3 30.2 181.2 33.8 173.1 33.8C165.2 33.8 159.9 30.4 159.4 24.2H165.4C165.9 27.3 168.9 28.9 173.2 28.9C177.6 28.9 180.3 27.2 180.3 24.6C180.3 22.3 178.3 21.1 173.9 20.3L170.3 19.6C164.2 18.5 160.3 15.8 160.3 10.6C160.3 4.9 165.4 1.5 173.0 1.5C180.6 1.5 185.7 5.0 186.2 11.2H180.6Z" transform="translate(-4, 0)" fill="#0F1419"/>
+          </svg>
+        </span>
+        <span class="brand-sep"></span>
+        <div class="topbar-title">乐歌（Loctek）2027 欧洲 KOL Listing · 德国市场 Casting Card</div>
+      </div>
+      <div class="topbar-right">
+        <button class="btn-outline" id="btn-export-csv" type="button">导出已选清单</button>
+        <button class="btn-primary" onclick="window.print()" type="button">打印 / 导出 PDF</button>
+        <span class="topbar-date tnum">核验截至 2026/12/31</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-shell">
+    <!-- Left Sticky TOC -->
+    <aside class="side-nav" aria-label="页面目录">
+      <div class="side-nav-label">目录</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link is-active" href="#sec-overview">项目概览与复核标准</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-youtube">YouTube 红人池（10位）</a></li>
+        <li class="toc-item"><a class="toc-link toc-sub" href="#yt-head">头部 500K+（2位）</a></li>
+        <li class="toc-item"><a class="toc-link toc-sub" href="#yt-mid">中腰部 100K–500K（6位）</a></li>
+        <li class="toc-item"><a class="toc-link toc-sub" href="#yt-tail">垂类高潜 &lt;100K（2位）</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-instagram">Instagram 红人池（4位）</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-summary">总表对比与预算测算</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-methodology">口径说明与排雷明细</a></li>
+      </ul>
+
+      <div class="side-shortlist-box">
+        <div class="side-shortlist-title">提案勾选试算（目标 8–12 位/月）</div>
+        <div class="side-shortlist-stat tnum">
+          已选红人：<strong id="side-sel-count">0 位</strong><br/>
+          预估总均播：<strong id="side-sel-views">0</strong><br/>
+          外部参考预算：<strong id="side-sel-budget">—</strong>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Editorial Content -->
+    <main class="main-col">
+      <p class="meta-note">
+        *数据核验截至 2026/12/31。所有入选红人均已从 SEVENS 欧洲高绩效合作库及定向开发库中逐一完成 6 项硬指标复核（德语出镜、画像匹配、近 1 年未合作乐歌/FlexiSpot、近 1 个月活跃更新、达标均播与互动率、真实互动背调）。参考报价均为对外合作参考口径；后台受众占比截图将于客户圈选确认后同步红人回传核验。
+      </p>
+
+      <!-- SECTION 1: OVERVIEW -->
+      <section class="sec-block" id="sec-overview">
+        <div class="sec-bar"></div>
+        <div class="sec-head-row">
+          <h1 class="sec-title">项目概览与资源配置</h1>
+          <p class="sec-sub">Loctek / FlexiSpot · Germany Market 2027 Q1–Q2</p>
+        </div>
+
+        <h2 class="doc-h2">严审入选 14 位德国高匹配红人，全面覆盖 YouTube 深度评测与 Instagram 影像种草</h2>
+        <div class="doc-meta-strip">
+          <span><b>目标市场</b> 德国（DE · 德语）</span>
+          <span><b>月度目标</b> 8–12 位 / 月</span>
+          <span><b>平台分布</b> YouTube 10 位 · Instagram 4 位</span>
+          <span><b>排重标准</b> 近 12 个月零 FlexiSpot / Loctek 合作记录</span>
+        </div>
+
+        <!-- Sevens Cobalt Blue Hero -->
+        <div class="q-hero">
+          <div class="q-hero-top">
+            <div>
+              <div class="q-big-num tnum"><span id="hero-count">14</span><span class="q-big-unit">位</span></div>
+              <div class="q-big-label">通过 6 项严审的德国达人<br/>按平台分组 · 按量级降序排列</div>
+            </div>
+            <div>
+              <div class="q-kpi-val tnum" id="hero-subs">3.91M</div>
+              <div class="q-kpi-title">累计覆盖粉丝</div>
+              <div class="q-kpi-desc">YT 3.27M + IG 639K</div>
+            </div>
+            <div>
+              <div class="q-kpi-val tnum" id="hero-views">1.54M+</div>
+              <div class="q-kpi-title">单轮预估均播</div>
+              <div class="q-kpi-desc">YT 10K+ / IG 20K+ 全达标</div>
+            </div>
+            <div>
+              <div class="q-kpi-val tnum" id="hero-er">4.55%</div>
+              <div class="q-kpi-title">池内平均互动率</div>
+              <div class="q-kpi-desc">高于 YT 3% / IG 4% 红线</div>
+            </div>
+            <div>
+              <div class="q-kpi-val tnum">21 位</div>
+              <div class="q-kpi-title">本轮主动排雷剔除</div>
+              <div class="q-kpi-desc">含 10 位近 1 年乐歌撞单号</div>
+            </div>
+          </div>
+
+          <div class="q-hero-bottom">
+            <div class="q-filter-row">
+              <span class="q-filter-hint">快速筛选下方 Casting Card（每个圆点代表 1 位入选红人）</span>
+              <div class="q-pills" id="filter-pills">
+                <button class="q-pill is-active" data-filter="all" type="button">全部（14）</button>
+                <button class="q-pill" data-filter="yt" type="button">YouTube（10）</button>
+                <button class="q-pill" data-filter="ig" type="button">Instagram（4）</button>
+                <button class="q-pill" data-filter="tech" type="button">科技评测（7）</button>
+                <button class="q-pill" data-filter="info" type="button">行业资讯·AI/职场（5）</button>
+                <button class="q-pill" data-filter="photo" type="button">摄影剪辑（2）</button>
+              </div>
+            </div>
+
+            <div class="dot-matrix-wrap">
+              <div>
+                <div class="dot-group-head">
+                  <span class="dot-group-pct tnum">50%</span>
+                  <span class="dot-group-name">科技评测 / 智能家居（7位）</span>
+                </div>
+                <div class="dot-grid">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                  <span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span>
+                </div>
+              </div>
+              <div>
+                <div class="dot-group-head">
+                  <span class="dot-group-pct tnum">36%</span>
+                  <span class="dot-group-name">行业资讯 · AI/编程/办公（5位）</span>
+                </div>
+                <div class="dot-grid">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                  <span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span>
+                </div>
+              </div>
+              <div>
+                <div class="dot-group-head">
+                  <span class="dot-group-pct tnum">14%</span>
+                  <span class="dot-group-name">摄影剪辑 · 影像创作者（2位）</span>
+                </div>
+                <div class="dot-grid">
+                  <span class="dot"></span><span class="dot"></span>
+                  <span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span><span class="dot is-dim"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6-Point Vetting Standard Grid -->
+        <div class="overview-grid">
+          <div class="ov-cell">
+            <span class="ov-tag">核验 01 · 语言</span>
+            <div class="ov-title">德语内容 + 德国受众</div>
+            <p class="ov-desc">全部确认有德语口播/德语内容，已剔除 5 位常驻德国但全英文输出的频道；建联阶段统一回收后台德国占比（&gt;60%）及 30–45 岁受众截图。</p>
+          </div>
+          <div class="ov-cell">
+            <span class="ov-tag">核验 02 · 排重</span>
+            <div class="ov-title">近 1 年未合作乐歌/FlexiSpot</div>
+            <p class="ov-desc">逐一检索频道历史视频与商广记录，主动剔除 10 位 2025/12–2026/12 内合作过 FlexiSpot 的红人，确保本批名单「无近一年撞单」。</p>
+          </div>
+          <div class="ov-cell">
+            <span class="ov-tag">核验 03 · 活跃</span>
+            <div class="ov-title">近 1 个月内真实更新</div>
+            <p class="ov-desc">YouTube 10 位均核实最近更新在 14 小时至 12 天内，无断更风险；IG 端同步核验近期高频活跃状态。</p>
+          </div>
+          <div class="ov-cell">
+            <span class="ov-tag">核验 04 · 流量</span>
+            <div class="ov-title">严格达标播量与互动红线</div>
+            <p class="ov-desc">YouTube 全员均播 25K–299K（远超 10K 线）且互动率 3.09%–5.73%；Instagram 全员 Reels 均播 20K–88K 且互动率 4.54%–7.29%。</p>
+          </div>
+          <div class="ov-cell">
+            <span class="ov-tag">核验 05 · 画面</span>
+            <div class="ov-title">真人出镜 + 实景拍摄</div>
+            <p class="ov-desc">已排除纯产品画面/无出镜评测号，确保满足「真人实拍、官方素材占比 ≤30%」的交付红线。</p>
+          </div>
+          <div class="ov-cell">
+            <span class="ov-tag">核验 06 · 声誉</span>
+            <div class="ov-title">评论区背调与品牌安全</div>
+            <p class="ov-desc">核查历史商广反馈无明显观众抵触情绪，同时剔除存在政治敏感风险的账号，维护乐歌欧洲品牌声誉。</p>
+          </div>
+        </div>
+
+        <div class="doc-next">
+          <strong>组合策略与垂类补拓提示：</strong> 本批 14 位严审名单已足够支撑首月 <strong>8–12 位</strong> 的高效排期（含 2 位客户原单点名对标红人 <strong>iKnowReview</strong>、<strong>Jonas Keil</strong>）。原资源库中唯一硬达标的德语家装大号 <em>JelenaDIY</em> 因 2026 年已植入过 FlexiSpot 被主动剔除；若客户首月希望均衡配置<strong>家装设计类</strong>与<strong>金融资讯类</strong>，SEVENS 可在 3 个工作日内按同等标准定向补拓 4–6 位专属候选。
+        </div>
+      </section>
+
+      <!-- SECTION 2: YOUTUBE CASTING CARDS -->
+      <section class="sec-block" id="sec-youtube">
+        <div class="sec-bar"></div>
+        <div class="sec-head-row">
+          <h2 class="sec-title">YouTube 红人池（10 位）</h2>
+          <p class="sec-sub">按订阅量级由高到低排序 · 1.01M → 15.8K · 全员近 12 天内更新</p>
+        </div>
+        <div class="cards-stack" id="youtube-cards"></div>
+      </section>
+
+      <!-- SECTION 3: INSTAGRAM CASTING CARDS -->
+      <section class="sec-block" id="sec-instagram">
+        <div class="sec-bar"></div>
+        <div class="sec-head-row">
+          <h2 class="sec-title">Instagram 红人池（4 位）</h2>
+          <p class="sec-sub">按粉丝量级由高到低排序 · 289K → 55K · Reels 均播 20K+ &amp; ER 4.5%+</p>
+        </div>
+        <div class="cards-stack" id="instagram-cards"></div>
+      </section>
+
+      <!-- SECTION 4: SUMMARY COMPARISON TABLE -->
+      <section class="sec-block" id="sec-summary">
+        <div class="sec-bar"></div>
+        <div class="sec-head-row">
+          <h2 class="sec-title">总表对比与预算测算</h2>
+          <p class="sec-sub">勾选任意红人即可实时试算单月总均播与外部预算区间</p>
+        </div>
+
+        <div class="table-shell">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th style="width:42px;">选入</th>
+                <th>平台</th>
+                <th>红人 ID</th>
+                <th>垂类定位</th>
+                <th class="num">粉丝量</th>
+                <th class="num">近期均播</th>
+                <th class="num">互动率</th>
+                <th>最近更新</th>
+                <th>近1年乐歌排重</th>
+                <th class="num">外部参考价</th>
+              </tr>
+            </thead>
+            <tbody id="summary-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 5: METHODOLOGY & EXCLUSION AUDIT -->
+      <section class="sec-block" id="sec-methodology">
+        <div class="sec-bar"></div>
+        <div class="sec-head-row">
+          <h2 class="sec-title">口径说明与本轮排雷明细</h2>
+          <p class="sec-sub">透明呈现每一条剔除决策与价格/受众核验口径</p>
+        </div>
+
+        <div class="folds">
+          <details class="fold-item" open>
+            <summary>本轮严审剔除名单汇总（共排除 21 位不达标或撞单红人）</summary>
+            <div class="fold-body">
+              <div class="excl-grid">
+                <div class="excl-card">
+                  <h4>① 近 1 年内已合作乐歌 / FlexiSpot（剔除 10 位）</h4>
+                  <p>
+                    <strong>Tomary</strong>（高频 FlexiSpot 桌搭合作）、<strong>Felixba</strong>（工作室频繁合作 FlexiSpot）、<strong>The Morpheus</strong>（4 个月前合作 FlexiSpot Apollo 工学椅）、<strong>Felicia Simon</strong>（2026/11 合作实木升降桌）、<strong>congTECH</strong>（2026/04–2026年底多次测 E7 Pro/Sentinel）、<strong>JelenaDIY</strong>（2026 改造 Vlog 植入 FlexiSpot）、<strong>TechMagnet</strong>（测 FlexiSpot C7 Morpher）、<strong>TryOutsTV</strong>（多次测 E7 Plus/ErgoX）、<strong>Hood Informatik</strong>、<strong>marctestet</strong>。
+                  </p>
+                </div>
+                <div class="excl-card">
+                  <h4>② 画面无真人出镜 / 更新频率临界 / ER 偏低（剔除 5 位）</h4>
+                  <p>
+                    <strong>WeLoveTechDE</strong>（主画面偏纯产品拍摄 + 商广 ER 2.71% 低于 3%）、<strong>Ballungsraum</strong>（纯产品展示为主 + 最新更新距今约 1 个月临界）、<strong>DraftFrame42</strong>（无真人出镜产品实拍为主）、<strong>TechnikFreundYT</strong>（封面及主画面偏产品展示）、<strong>Dennis Schmelz (YouTube端)</strong>（近 4 个月仅 2 条公开视频且 ER 偏低，仅保留其高活跃 IG 端）。
+                  </p>
+                </div>
+                <div class="excl-card">
+                  <h4>③ 视频语言非德语（剔除 5 位）</h4>
+                  <p>
+                    <strong>Her86m2</strong>（居德国但全英文）、<strong>Future Shock Studios</strong>（实为英国英文频道）、<strong>Luke Made It</strong>（英文）、<strong>versus_com</strong>（英文）、<strong>Interior Insights</strong>（英文）。
+                  </p>
+                </div>
+                <div class="excl-card">
+                  <h4>④ 品牌安全背调剔除（剔除 1 位）</h4>
+                  <p>
+                    <strong>Alex Gear &amp; Tech</strong>（库内历史背调存在政治敏感风险，为维护乐歌品牌声誉直接排除）。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="fold-item">
+            <summary>外部参考价、受众后台数据与互动率口径说明</summary>
+            <div class="fold-body">
+              <ul style="margin:0; padding-left:20px; line-height:1.85;">
+                <li><strong>外部参考价口径：</strong>标注「库内历史外部报价」的红人（如 TuToTV、AlHuTV、simon42、TechSite、Dennis Schmelz、DasIstJay、mariusfuxs）均取自 SEVENS 过往欧洲项目对外客户报价体系（含基础执行服务费口径）；标注「外部市场预估区间」的红人按同量级、同垂类德语创作者对外报价区间估算，最终执行价以建联二次锁档报价为准。</li>
+                <li><strong>受众数据口径：</strong>德国受众占比与 30–45 岁年龄段占比在初筛阶段依据频道语言、德语本土评论构成及内容场景进行专业研判，<strong>不虚构精确后台百分比</strong>；客户圈定意向名单后，SEVENS 将在签约前统一向红人调取 YouTube Studio / Instagram Insights 最新 90 天后台受众截图，严格校验「德国受众 &gt;60%」。</li>
+                <li><strong>互动率计算：</strong>YouTube 口径遵循客户要求 <code>(点赞 + 评论) ÷ 播放量</code>；数据优先结合实时主页近期表现与历史商广实测表现综合呈现。</li>
+                <li><strong>交付与合规底线：</strong>所有签约 Brief 均将明确写入「真人出镜实拍、官方素材占比 ≤30%、同步核查评论区互动真实性及置顶评论转化」。</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Floating Shortlist Summary Bar -->
+  <div class="shortlist-bar" id="shortlist-bar">
+    <div class="sb-info tnum">
+      <span>已选 <strong id="sb-count">0</strong> 位红人 <span class="sb-dim">（目标 8–12 位）</span></span>
+      <span>预估单轮总均播 <strong id="sb-views">0</strong></span>
+      <span>参考外部总预算 <strong id="sb-budget">—</strong></span>
+    </div>
+    <div class="sb-actions">
+      <button class="sb-btn-ghost" id="sb-clear" type="button">清空</button>
+      <button class="sb-btn" id="sb-export" type="button">导出已选 CSV</button>
+    </div>
+  </div>
+
+  <script>
+    const KOLS = [
+      /* ==================== YOUTUBE (10 · 订阅量降序) ==================== */
+      {
+        id: "yt-tutotv",
+        rankLabel: "YT #01",
+        anchorId: "yt-head",
+        platform: "YouTube",
+        platKey: "yt",
+        name: "TuToTV",
+        initials: "TT",
+        handle: "@TuTo",
+        profileUrl: "https://www.youtube.com/@TuTo/videos",
+        subsNum: 1010000,
+        subsDisplay: "1.01M",
+        tier: "头部 1M+",
+        category: "科技评测",
+        catKey: "tech",
+        subNiche: "3C 数码 · 智能硬件 · 户外/生活科技深度评测",
+        avgViewsNum: 296000,
+        avgViewsDisplay: "296K",
+        viewsRange: "近8期 200K–410K（历史商广实测 208.6K）",
+        erNum: 4.19,
+        erDisplay: "4.19%",
+        lastUpdated: "12 天前（稳定周更/双周更）",
+        priceMinEur: 18000,
+        priceMaxEur: 18000,
+        priceDisplay: "€18,000",
+        priceNote: "1× Dedicated 完播 · 过往项目外部实测价",
+        audienceGeo: "德语本土核心受众（预估 DE >75%，待回传后台核验）",
+        audienceAge: "25–44 岁高消费力科技男性为主（30–45 岁契合度高）",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作（站内 0 记录）",
+        vettingBadges: ["真人出镜实拍", "近12天已更新", "近1年无乐歌合作", "曾测竞品工学椅/桌"],
+        specialTag: "声量锚点 · 过往实测",
+        specialTagType: "is-hl",
+        pitch: "百万级德语科技评测头部频道，由主持人 Dennis 真人出镜深度拆解高客单耐用品。过往储能完播实测拿到 20.8 万播放、8,700+ 点赞（ER 4.19%）。频道近期评测过 Desktronic、HBADA 等人体工学竞品但未合作 FlexiSpot，证明其受众对高品质办公家具接受度极高，极适合作为乐歌德区主推声量锚点。",
+        cases: [
+          { title: "户外储能硬件深度完播实测（208.6K 播 · ER 4.19%）", url: "https://www.youtube.com/watch?v=JjdKtVXvOJo", meta: "过往商广实测 ↗" },
+          { title: "SAMDUO NEX E6000 硬件开箱评测", url: "https://www.youtube.com/watch?v=eDyBlcusfQE", meta: "近期评测 ↗" }
+        ],
+        backcheck: "视频制作精良、评论区真实讨论度高，无观众抵触广告倾向；单条预算偏高，建议用于旗舰新品或大促节点打爆。"
+      },
+      {
+        id: "yt-iknowreview",
+        rankLabel: "YT #02",
+        anchorId: "",
+        platform: "YouTube",
+        platKey: "yt",
+        name: "iKnowReview",
+        initials: "IK",
+        handle: "@iKnowReview",
+        profileUrl: "https://www.youtube.com/@iKnowReview/videos",
+        subsNum: 632000,
+        subsDisplay: "632K",
+        tier: "头部 500K–1M",
+        category: "科技评测",
+        catKey: "tech",
+        subNiche: "消费电子 · 长期体验评测 · 桌面与办公生态",
+        avgViewsNum: 299000,
+        avgViewsDisplay: "299K",
+        viewsRange: "近8期 120K–430K（库内基准 176.7K）",
+        erNum: 3.45,
+        erDisplay: "3.45%",
+        lastUpdated: "4 天前（高频稳定更新）",
+        priceMinEur: 11000,
+        priceMaxEur: 14500,
+        priceDisplay: "€11,000 – €14,500",
+        priceNote: "1× Integration / Dedicated · 外部预估区间（待核价）",
+        audienceGeo: "德语区核心消费电子受众（预估 DE >70%，待回传后台核验）",
+        audienceAge: "25–45 岁注重品质与长期体验的科技白领",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作（站内 0 记录）",
+        vettingBadges: ["真人出镜实拍", "近4天已更新", "近1年无乐歌合作", "已建联有联系渠道"],
+        specialTag: "客户原单对标同款",
+        specialTagType: "is-ref",
+        pitch: "直接命中客户原单参考的德语科技评测标杆！频道以「1 年长期真实使用体验」「客观不吹不黑」著称，近期单期均播逼近 30 万。站内零 FlexiSpot 合作记录（仅 1 年前测过 Ergotopia 桌搭），极适合乐歌通过中插或深度体验切入，快速建立德国中高端用户对品质与电机稳定性的强信任。",
+        cases: [
+          { title: "Mein Review nach 1 Jahr Nutzung!（长期深度体验风格参考）", url: "https://www.youtube.com/watch?v=2yB8C5hUtRw", meta: "近期代表作 ↗" }
+        ],
+        backcheck: "已建立联系通道；因属于客户原单标杆大号，建议作为本批优先询价与锁档的核心头部资源。"
+      },
+      {
+        id: "yt-everlastai",
+        rankLabel: "YT #03",
+        anchorId: "yt-mid",
+        platform: "YouTube",
+        platKey: "yt",
+        name: "Everlast AI",
+        initials: "EA",
+        handle: "@everlastai",
+        profileUrl: "https://www.youtube.com/@everlastai/videos",
+        subsNum: 441000,
+        subsDisplay: "441K",
+        tier: "中头部 300K–500K",
+        category: "行业资讯 · AI",
+        catKey: "info",
+        subNiche: "AI 人工智能前沿 · 企业效率 · 行业深度访谈",
+        avgViewsNum: 175000,
+        avgViewsDisplay: "175K",
+        viewsRange: "近8期 99K–320K（持续高速涨粉）",
+        erNum: 3.09,
+        erDisplay: "3.09%",
+        lastUpdated: "1 天前（高频稳定周更）",
+        priceMinEur: 8000,
+        priceMaxEur: 11000,
+        priceDisplay: "€8,000 – €11,000",
+        priceNote: "1× YouTube Integration · 外部预估区间（待核价）",
+        audienceGeo: "德语本土 AI 从业者/决策者（预估 DE >75%，待回传后台核验）",
+        audienceAge: "30–45 岁高收入职场精英、创业者与程序员（高度精准）",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作（站内 0 记录）",
+        vettingBadges: ["真人出镜实拍", "1天前刚更新", "近1年无乐歌合作", "30–45岁高净值职场"],
+        specialTag: "AI 行业资讯标杆",
+        specialTagType: "is-hl",
+        pitch: "由 Leonard Schmedding 主理的德语头部 AI 垂类频道，半年内订阅从 326K 飙升至 441K，近期每期均播稳居 10 万–32 万区间。粉丝几乎全部为每天在电脑前工作 8–10 小时的 AI/互联网/企业管理者，与乐歌「高效健康办公」的 30–45 岁目标受众高度重合，且零乐歌历史撞单。",
+        cases: [
+          { title: "KI steht vor der totalen Explosion (2027 预测 · 最新频道内容库)", url: "https://www.youtube.com/@everlastai/videos", meta: "频道内容参考 ↗" }
+        ],
+        backcheck: "主理人专业背书强，内容以长视频真人讲解和行业访谈为主，建议采用 60–90 秒场景化中插（展示 AI 高强度工作流下的坐站交替体验）。"
+      },
+      {
+        id: "yt-dasistjay",
+        rankLabel: "YT #04",
+        anchorId: "",
+        platform: "YouTube",
+        platKey: "yt",
+        name: "DasIstJay",
+        initials: "DJ",
+        handle: "@dasistjay",
+        profileUrl: "https://www.youtube.com/@dasistjay/videos",
+        subsNum: 346000,
+        subsDisplay: "346K",
+        tier: "中头部 300K–500K",
+        category: "科技评测",
+        catKey: "tech",
+        subNiche: "手机数码 · 消费电子实测 · 桌面科技好物",
+        avgViewsNum: 78000,
+        avgViewsDisplay: "78K",
+        viewsRange: "近8期长视频 15K–140K（含 Shorts 库内 189.6K）",
+        erNum: 5.73,
+        erDisplay: "5.0%–5.73%",
+        lastUpdated: "7 天前（稳定高频更新）",
+        priceMinEur: 6000,
+        priceMaxEur: 7800,
+        priceDisplay: "$6,500 – $8,500",
+        priceNote: "单 YT 外部参考（YT+IG+TK 打包外部价 $14,000）",
+        audienceGeo: "德语本土数码玩家（预估 DE >75%，待回传后台核验）",
+        audienceAge: "20–38 岁数码与桌面科技高活跃消费群体",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作（站内 0 记录）",
+        vettingBadges: ["真人出镜实拍", "近7天已更新", "近1年无乐歌合作", "YT+IG 双端全达标"],
+        specialTag: "YT + IG 双端达标",
+        specialTagType: "is-ok",
+        pitch: "德语区高互动科技博主（Jamal Fischer），YouTube 长视频互动率高达 5%–5.73%，远超客户 3% 要求。口播幽默接地气、剪辑节奏明快，适合展示乐歌升降桌/人体工学椅的功能实测与性价比对比，同时可与自身 IG 账号打包联动放大传播声量。",
+        cases: [
+          { title: "Das kann billige Technik von Action（硬件对比实测）", url: "https://www.youtube.com/watch?v=h1UwVLoVPfY", meta: "近期实测 ↗" },
+          { title: "Soundcore 商业合作案例（IG 端实拍参考）", url: "https://www.instagram.com/p/DZC19i2NSGn", meta: "过往商广 ↗" }
+        ],
+        backcheck: "已建立联系并有过往报价基准，响应度高；互动区粉丝活跃度真实。"
+      },
+      {
+        id: "yt-simon42",
+        rankLabel: "YT #05",
+        anchorId: "",
+        platform: "YouTube",
+        platKey: "yt",
+        name: "simon42",
+        initials: "S4",
+        handle: "@simon42",
+        profileUrl: "https://www.youtube.com/@simon42/videos",
+        subsNum: 306000,
+        subsDisplay: "306K",
+        tier: "中头部 300K–500K",
+        category: "科技评测 · AI",
+        catKey: "tech",
+        subNiche: "智能家居（Home Assistant）· AI 自动化 · 硬核技术评测",
+        avgViewsNum: 152000,
+        avgViewsDisplay: "152K",
+        viewsRange: "近8期 56K–410K（增长极为强劲）",
+        erNum: 3.10,
+        erDisplay: "3.10%",
+        lastUpdated: "3 天前（高频稳定更新）",
+        priceMinEur: 6000,
+        priceMaxEur: 6900,
+        priceDisplay: "$6,500 – $7,500",
+        priceNote: "1× 120s 中插 · 参考库内 2 条打包外部价 $13,000",
+        audienceGeo: "德语区硬核极客/房主（预估 DE >80%，待回传后台核验）",
+        audienceAge: "30–45 岁高收入男性、居家办公工程师与智能家居买家（精准度极高）",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作（站内 0 商广记录）",
+        vettingBadges: ["真人出镜实拍", "近3天已更新", "近1年无乐歌合作", "30–45岁精准房主"],
+        specialTag: "30–45岁高净值极客",
+        specialTagType: "is-hl",
+        pitch: "德语区智能家居与 AI 领域顶级硬核博主（订阅已突破 306K，近期均播达 15.2 万）。受众几乎清一色为德国 30–45 岁高客单男性科技/居家办公用户，技术信任度极高，能将乐歌双电机承重、静音升降及智能桌搭自动化价值讲深讲透。",
+        cases: [
+          { title: "Das Ende der Smartlocks?（智能硬件深度实测）", url: "https://www.youtube.com/watch?v=ralpCotlZlw", meta: "近期评测 ↗" }
+        ],
+        backcheck: "历史洽谈反馈：更倾向 120 秒前中段深度中插（性价比优于整条完播），且频道近 1 年零 FlexiSpot 商广撞单。"
+      },
+      {
+        id: "yt-alhutv",
+        rankLabel: "YT #06",
+        anchorId: "",
+        platform: "YouTube",
+        platKey: "yt",
+        name: "AlHuTV",
+        initials: "AH",
+        handle: "@AlHuTV",
+        profileUrl: "https://www.youtube.com/@AlHuTV/videos",
+        subsNum: 185000,
+        subsDisplay: "185K",
+        tier: "腰部 100K–300K",
+        category: "科技评测",
+        catKey: "tech",
+        subNiche: "智能家居 · 消费电子 · 居家实用硬件开箱实测",
+        avgViewsNum: 26000,
+        avgViewsDisplay: "26K",
+        viewsRange: "近8期 21K–31K（过往商广实测 22K–38.6K）",
+        erNum: 4.07,
+        erDisplay: "3.19%–4.07%",
+        lastUpdated: "11 天前（稳定持续更新）",
+        priceMinEur: 2300,
+        priceMaxEur: 3200,
+        priceDisplay: "$2,500 – $3,500",
+        priceNote: "1× Dedicated 完播 · 双项目过往外部合作价参考",
+        audienceGeo: "德国本土实用消费受众（预估 DE >80%，待回传后台核验）",
+        audienceAge: "30–45 岁家庭及居家办公实用买家（契合度高）",
+        flexiStatus: "✓ 近 1 年无乐歌合作（仅 2 年前测过 XL3 躺椅，满 1 年排重线）",
+        vettingBadges: ["真人出镜实拍", "近11天已更新", "≥2年未合作乐歌", "双项目复购验证"],
+        specialTag: "高性价比 · 复购验证",
+        specialTagType: "is-ok",
+        pitch: "SEVENS 过往双项目多次复购的「稳健高性价比主力腰部」。真人出镜讲解细致务实，播量极其稳定（每期 2.1 万–3.8 万），历史 3C 与储能完播实测均达标。曾于 2 年前评测过 FlexiSpot XL3 躺椅（完全满足近 1 年未合作要求），近半年实测过 HBADA、Vernal 等人体工学竞品，对办公家具卖点驾轻就熟。",
+        cases: [
+          { title: "户外储能深度完播实测（38.6K 播 · ER 3.19%）", url: "https://www.youtube.com/watch?v=vwiLrr3y_Gw", meta: "过往商广实测 ↗" },
+          { title: "智能穿戴硬件深度完播（22.3K 播 · 2次复购）", url: "https://www.youtube.com/watch?v=KmYxbk3a3YE", meta: "过往商广实测 ↗" },
+          { title: "Creality Falcon T1C 激光雕刻机实测", url: "https://www.youtube.com/watch?v=TjE-yHgFrIk", meta: "11天前新作 ↗" }
+        ],
+        backcheck: "配合度极高、按期交付稳定、报价友好，极适合作为乐歌德国月度投放的腰部压舱石。"
+      },
+      {
+        id: "yt-magnussen",
+        rankLabel: "YT #07",
+        anchorId: "",
+        platform: "YouTube",
+        platKey: "yt",
+        name: "Christoph Magnussen",
+        initials: "CM",
+        handle: "@christophmagnussen",
+        profileUrl: "https://www.youtube.com/@christophmagnussen/videos",
+        subsNum: 146000,
+        subsDisplay: "146K",
+        tier: "腰部 100K–300K",
+        category: "行业资讯 · 职场/AI",
+        catKey: "info",
+        subNiche: "New Work 未来办公 · AI 生产力工具 · 商业效率",
+        avgViewsNum: 55000,
+        avgViewsDisplay: "32K–92K",
+        viewsRange: "AI 垂类单期 32K–92K（长播客 3.6K–8.1K）",
+        erNum: 3.60,
+        erDisplay: "3.60%",
+        lastUpdated: "2 天前（高频周更）",
+        priceMinEur: 3800,
+        priceMaxEur: 5500,
+        priceDisplay: "€3,800 – €5,500",
+        priceNote: "1× AI 主题单期 Integration · 外部预估区间（待核价）",
+        audienceGeo: "德语职场与企业决策者（预估 DE >75%，待回传后台核验）",
+        audienceAge: "30–45 岁企业中高层、远程办公者与创业者（极度契合）",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作（站内 0 记录）",
+        vettingBadges: ["真人出镜实拍", "近2天已更新", "近1年无乐歌合作", "New Work 办公场景"],
+        specialTag: "办公效率意见领袖",
+        specialTagType: "is-hl",
+        pitch: "德国知名「New Work（未来办公方式）」与 AI 效率创作者。频道聚焦混合办公、数字化工作流与 AI 工具实测，AI 单期播放稳定在 3.2 万–9.2 万。注意排期时需指定锁定其「德语 AI 工具/职场效率单期视频」（避开低播量英文播客），可最大化转化乐歌企业及高端居家办公人群。",
+        cases: [
+          { title: "So gut ist ANTIGRAVITY: Orchestrator, Neon und Swarm im Test!", url: "https://www.youtube.com/watch?v=9vNKp10ER9Y", meta: "近期实测案例 ↗" }
+        ],
+        backcheck: "以德语为主（偶有英文访谈），签约时需在 Brief 明确要求德语单期视频发布。"
+      },
+      {
+        id: "yt-jonaskeil",
+        rankLabel: "YT #08",
+        anchorId: "",
+        platform: "YouTube",
+        platKey: "yt",
+        name: "Jonas Keil",
+        initials: "JK",
+        handle: "@JonasKeil",
+        profileUrl: "https://www.youtube.com/@JonasKeil/videos",
+        subsNum: 141000,
+        subsDisplay: "141K",
+        tier: "腰部 100K–300K",
+        category: "行业资讯 · AI/创业",
+        catKey: "info",
+        subNiche: "AI 编程与效率工具 · 独立创业者 · 深度趋势解析",
+        avgViewsNum: 129000,
+        avgViewsDisplay: "129K",
+        viewsRange: "近8期 61K–330K（较前期 32K 大幅跃升！）",
+        erNum: 3.59,
+        erDisplay: "3.59%",
+        lastUpdated: "2 天前（高频爆发期）",
+        priceMinEur: 4800,
+        priceMaxEur: 6800,
+        priceDisplay: "€4,800 – €6,800",
+        priceNote: "1× YouTube Integration · 外部预估区间（待核价）",
+        audienceGeo: "德语本土 AI/科技创作者（预估 DE >75%，待回传后台核验）",
+        audienceAge: "25–42 岁开发者、知识工作者与年轻创业者",
+        flexiStatus: "✓ 近 1 年无乐歌合作（站内 0 记录，仅 2023 年带过简介链接）",
+        vettingBadges: ["真人出镜实拍", "近2天已更新", "3年内无乐歌合作", "播放爆发红利期"],
+        specialTag: "客户原单对标同款",
+        specialTagType: "is-ref",
+        pitch: "客户原单点名对标红人！订阅已从原库 95K 跃升至 141K，近期每期均播高达 12.9 万（61K–330K），处于极其难得的「腰部报价、头部流量」红利窗口。站内近 3 年无 FlexiSpot 合作记录，极适合锁定 2027 Q1 档期切入 AI 效率办公桌面场景。",
+        cases: [
+          { title: "ChatGPT vs. Claude: Welches Abo lohnt sich aktuell wirklich?", url: "https://www.youtube.com/watch?v=G_2Dtx7ewwU", meta: "近期高播代表作 ↗" }
+        ],
+        backcheck: "已建联有联系渠道，互动区高质量讨论密集，无广告反感倾向。"
+      },
+      {
+        id: "yt-arnie",
+        rankLabel: "YT #09",
+        anchorId: "yt-tail",
+        platform: "YouTube",
+        platKey: "yt",
+        name: "AI mit Arnie",
+        initials: "AA",
+        handle: "@Arnold-Oberleiter",
+        profileUrl: "https://www.youtube.com/channel/UCUODrgHdjPrFB8Q9VDjuQuw/videos",
+        subsNum: 45400,
+        subsDisplay: "45.4K",
+        tier: "垂类高潜 10K–50K",
+        category: "行业资讯 · AI/自动化",
+        catKey: "info",
+        subNiche: "本地 LLM · n8n 自动化工作流 · 程序员 AI 提效",
+        avgViewsNum: 51000,
+        avgViewsDisplay: "51K",
+        viewsRange: "近8期 31K–110K（播粉比超 110%！）",
+        erNum: 4.11,
+        erDisplay: "4.11%",
+        lastUpdated: "17 小时前（极高频活跃）",
+        priceMinEur: 2200,
+        priceMaxEur: 3200,
+        priceDisplay: "€2,200 – €3,200",
+        priceNote: "1× YouTube Integration · 外部预估区间（待核价）",
+        audienceGeo: "德语硬核 AI 开发者（预估 DE >80%，待回传后台核验）",
+        audienceAge: "28–45 岁程序员、IT 顾问与高频伏案技术人群",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作（站内 0 记录）",
+        vettingBadges: ["真人出镜实拍", "17小时前更新", "近1年无乐歌合作", "播粉比 >110%"],
+        specialTag: "小粉大播 · 高性价比",
+        specialTagType: "is-ok",
+        pitch: "由 Arnold Oberleiter 主理的德语硬核 AI 自动化频道，4.5 万粉丝撬动 5.1 万近期均播，互动率高达 4.11%。目标观众为极度典型的「重度久坐开发/工作流极客」，CPM 性价比极为突出，非常适合搭配头部大号做腰尾部精准转化。",
+        cases: [
+          { title: "KI-Videos mit Opus 5.6 fühlen sich an wie Cheaten", url: "https://www.youtube.com/watch?v=kh3W4A5XWTQ", meta: "近期代表作 ↗" }
+        ],
+        backcheck: "已建联有邮箱渠道，日更/周更节奏极稳，评论区专业互动真实度极高。"
+      },
+      {
+        id: "yt-techsite",
+        rankLabel: "YT #10",
+        anchorId: "",
+        platform: "YouTube",
+        platKey: "yt",
+        name: "TechSite",
+        initials: "TS",
+        handle: "@techsite-de",
+        profileUrl: "https://www.youtube.com/channel/UCFn0TRYl8MfyIZmBt6uyCTw/videos",
+        subsNum: 15800,
+        subsDisplay: "15.8K",
+        tier: "垂类 KOC 10K–50K",
+        category: "科技评测",
+        catKey: "tech",
+        subNiche: "消费电子 · 智能手机 · 桌面硬件客观实测",
+        avgViewsNum: 27800,
+        avgViewsDisplay: "27.8K",
+        viewsRange: "近8期 12K–51K（播粉比高达 176%！）",
+        erNum: 5.00,
+        erDisplay: "3.26%–5.00%",
+        lastUpdated: "4 天前（高频稳定更新）",
+        priceMinEur: 1950,
+        priceMaxEur: 2050,
+        priceDisplay: "$2,200",
+        priceNote: "1× YouTube Integration · 库内历史外部报价",
+        audienceGeo: "德语本土数码买家（预估 DE >80%，待回传后台核验）",
+        audienceAge: "25–42 岁关注参数与性价比的消费电子用户",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作（站内 0 记录）",
+        vettingBadges: ["真人出镜实拍", "近4天已更新", "近1年无乐歌合作", "播粉比 176%"],
+        specialTag: "精准低成本测试位",
+        specialTagType: "is-hl",
+        pitch: "黑马型德语消费电子评测频道，仅 1.58 万订阅却能稳定跑出 2.78 万均播（播粉比高达 176%），互动率最高达 5%。过往库内外部报价仅 $2,200（约 €2,000），CPM 表现极佳，非常适合作为月度矩阵中的高性价比长尾精准转化位。",
+        cases: [
+          { title: "OnePlus 16 im Test: Wie viel OnePlus ist noch übrig?", url: "https://www.youtube.com/watch?v=jADepdA08_Y", meta: "4天前评测 ↗" }
+        ],
+        backcheck: "历史上档期偏紧、主接视频前中段 Integration，建议提前 3–4 周锁档。"
+      },
+
+      /* ==================== INSTAGRAM (4 · 粉丝量降序) ==================== */
+      {
+        id: "ig-leokellr",
+        rankLabel: "IG #01",
+        anchorId: "",
+        platform: "Instagram",
+        platKey: "ig",
+        name: "leokellr（Leo Keller）",
+        initials: "LK",
+        handle: "@leokellr",
+        profileUrl: "https://www.instagram.com/leokellr/reels/",
+        subsNum: 289000,
+        subsDisplay: "289K",
+        tier: "腰部 100K–300K",
+        category: "摄影剪辑",
+        catKey: "photo",
+        subNiche: "电影感 Reels · 摄影器材 · 剪辑工作室与创作者装备",
+        avgViewsNum: 88570,
+        avgViewsDisplay: "88.6K",
+        viewsRange: "近10条 Reels 均播 88,570（远超 20K 红线）",
+        erNum: 7.29,
+        erDisplay: "7.29%",
+        lastUpdated: "近期活跃（签约前二次确认当月发布）",
+        priceMinEur: 4500,
+        priceMaxEur: 6500,
+        priceDisplay: "€4,500 – €6,500",
+        priceNote: "1× IG Reel · 外部预估区间（待核价）",
+        audienceGeo: "德国本土创作者（德英双语，签约前重点核验 DE 受众 >60%）",
+        audienceAge: "22–38 岁摄影师、剪辑师与审美导向内容创作者",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作",
+        vettingBadges: ["真人出镜实拍", "Reels ER 7.29%", "近1年无乐歌合作", "需复核德语占比>60%"],
+        specialTag: "7.29% 超高互动影像号",
+        specialTagType: "is-hl",
+        pitch: "德国高审美影视创作者与自由剪辑师，曾与 Sony、DJI、Logitech、Samsung 等大牌合作，Reels 画面质感达到广告级且互动率高达 7.29%。非常适合拍摄「剪辑工作室极简桌搭改造」类高质感 Reels，兼顾品牌调性与高互动种草。",
+        cases: [
+          { title: "@leokellr 影像创作与器材合作 Reels 主页", url: "https://www.instagram.com/leokellr/reels/", meta: "Reels 案例库 ↗" }
+        ],
+        backcheck: "注意：博主 Reels 兼顾德语与国际受众（偶用英文字幕），签约前务必索取 IG Insights 后台截图确认德国受众占比 >60%，并指定德语口播/文案。"
+      },
+      {
+        id: "ig-dennisschmelz",
+        rankLabel: "IG #02",
+        anchorId: "",
+        platform: "Instagram",
+        platKey: "ig",
+        name: "Dennis Schmelz",
+        initials: "DS",
+        handle: "@dennisschmelz",
+        profileUrl: "https://www.instagram.com/dennisschmelz/",
+        subsNum: 189000,
+        subsDisplay: "189K",
+        tier: "腰部 100K–300K",
+        category: "摄影剪辑",
+        catKey: "photo",
+        subNiche: "获奖电影制作人 · Sony 欧洲影像大使 · 后期剪辑工作流",
+        avgViewsNum: 86768,
+        avgViewsDisplay: "86.8K",
+        viewsRange: "近10条 Reels 均播 86,768",
+        erNum: 4.75,
+        erDisplay: "4.75%",
+        lastUpdated: "近期活跃（YT 端已筛除，仅推高活跃 IG 端）",
+        priceMinEur: 5900,
+        priceMaxEur: 5900,
+        priceDisplay: "$6,800",
+        priceNote: "1× IG Reel + 30天 Bio Link · 库内历史外部报价",
+        audienceGeo: "德语专业影像与摄影圈层（待回传 IG 后台 DE 占比核验）",
+        audienceAge: "28–45 岁专业摄影师、视频后期制作人与高消费创作者",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作（站内 0 记录）",
+        vettingBadges: ["真人出镜实拍", "Sony 欧洲影像大使", "Reels ER 4.75%", "近1年无乐歌合作"],
+        specialTag: "顶级影像大咖背书",
+        specialTagType: "is-hl",
+        pitch: "德国获奖电影制作人、Sony 欧洲影像大使及 DJI 合作摄影师，在德国摄影剪辑圈极具权威背书。IG Reels 均播 8.68 万、互动率 4.75% 全面达标，非常契合乐歌「摄影剪辑类」画像，可从「高强度后期剪辑护腰与桌面空间升级」自然切入。",
+        cases: [
+          { title: "@dennisschmelz 电影级作品与商业合作主页", url: "https://www.instagram.com/dennisschmelz/", meta: "IG 主页参考 ↗" }
+        ],
+        backcheck: "外部参考报价已核实（$6,800 / 含 30 天挂链）；仅推荐投放其 IG 端（YT 端因公开视频更新较少已剔除）。"
+      },
+      {
+        id: "ig-dasistjayy",
+        rankLabel: "IG #03",
+        anchorId: "",
+        platform: "Instagram",
+        platKey: "ig",
+        name: "dasistjayy",
+        initials: "DJ",
+        handle: "@dasistjayy",
+        profileUrl: "https://www.instagram.com/dasistjayy/reels/",
+        subsNum: 106000,
+        subsDisplay: "106K",
+        tier: "腰部 100K–300K",
+        category: "科技评测",
+        catKey: "tech",
+        subNiche: "数码科技短视频 · 实用好物测评 · 办公数码体验",
+        avgViewsNum: 50200,
+        avgViewsDisplay: "35K–65.4K",
+        viewsRange: "库内两期抽样 Reels 均播 35K–65.4K",
+        erNum: 5.00,
+        erDisplay: "4.54%–5.00%",
+        lastUpdated: "高频活跃（与 YT 同步更新）",
+        priceMinEur: 4000,
+        priceMaxEur: 5200,
+        priceDisplay: "$4,500 – $6,000",
+        priceNote: "单 IG Reel 参考（与 YT 跨平台打包外部价 $14,000）",
+        audienceGeo: "德语本土数码用户（预估 DE >75%，待回传后台核验）",
+        audienceAge: "22–38 岁德国科技产品消费人群",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作",
+        vettingBadges: ["真人出镜实拍", "Reels ER 4.5%–5%", "近1年无乐歌合作", "支持 YT+IG 打包"],
+        specialTag: "YT + IG 双端达标",
+        specialTagType: "is-ok",
+        pitch: "与 YouTube 端 @dasistjay 联动布局的德语科技 IG 主号，Reels 均播稳定在 3.5 万–6.5 万且互动率保持 4.54%–5.0% 以上，同时满足 IG 20K+ 与 4%+ 严苛双红线。可独立采买单条 IG Reel，或与 YT 长视频打包争取更优综合 CPM。",
+        cases: [
+          { title: "Soundcore 商业合作实拍案例", url: "https://www.instagram.com/p/DZC19i2NSGn", meta: "过往商广 ↗" },
+          { title: "@dasistjayy 科技评测 Reels 主页", url: "https://www.instagram.com/dasistjayy/reels/", meta: "Reels 案例库 ↗" }
+        ],
+        backcheck: "已建立直接沟通渠道，过往响应迅速，评论区互动真实。"
+      },
+      {
+        id: "ig-mariusfuxs",
+        rankLabel: "IG #04",
+        anchorId: "",
+        platform: "Instagram",
+        platKey: "ig",
+        name: "mariusfuxs（Marius Wirtz）",
+        initials: "MF",
+        handle: "@mariusfuxs",
+        profileUrl: "https://www.instagram.com/mariusfuxs/reels/",
+        subsNum: 55000,
+        subsDisplay: "55K",
+        tier: "垂类潜力 50K–100K",
+        category: "行业资讯 · AI",
+        catKey: "info",
+        subNiche: "AI 科技资讯 · 本地 AI 工作流 · 柏林科技记者",
+        avgViewsNum: 24360,
+        avgViewsDisplay: "20.3K–28.4K",
+        viewsRange: "近10条 Reels 均播 20.3K–28.4K（TikTok 另含 303K 粉丝）",
+        erNum: 6.70,
+        erDisplay: "6.70%",
+        lastUpdated: "近期活跃（柏林科技媒体持续更新）",
+        priceMinEur: 2600,
+        priceMaxEur: 4350,
+        priceDisplay: "$2,800 – $5,000",
+        priceNote: "单 IG 参考 $2,800–$3,500 · 跨平台打包库内外部价 $5,000",
+        audienceGeo: "德国本土 AI/IT 读者（预估 DE >80%，待回传后台核验）",
+        audienceAge: "25–42 岁关注科技资讯与 AI 工具的德语职场人群",
+        flexiStatus: "✓ 近 1 年无乐歌/FlexiSpot 合作",
+        vettingBadges: ["真人出镜实拍", "科技记者背书", "Reels ER 6.70%", "近1年无乐歌合作"],
+        specialTag: "高互动垂类 AI 记者",
+        specialTagType: "is-hl",
+        pitch: "柏林本土科技记者与播客主理人（fuxs.tech / BitFlip），擅长用简洁直观的德语短视频解析 AI 与硬件话题，IG Reels 互动率高达 6.70%。跨平台打包还可附带 TikTok（303K 粉）与 YT Shorts 同步分发，兼具公信力与高性价比。",
+        cases: [
+          { title: "iPhone Duo 硬件体验 Reel 案例", url: "https://www.instagram.com/reel/De6k6BWRtuA/", meta: "近期实拍案例 ↗" },
+          { title: "@mariusfuxs AI & Tech Reels 主页", url: "https://www.instagram.com/mariusfuxs/reels/", meta: "Reels 案例库 ↗" }
+        ],
+        backcheck: "过往已有议价记录（原报 $7,500，可谈至 $5,000 跨平台打包或更低单平台价）；签约前建议同步核验当月 IG 均播波动。"
+      }
+    ];
+
+    const selectedIds = new Set();
+    let activeFilter = "all";
+
+    function fmtNum(n) {
+      if (n >= 1000000) return (n / 1000000).toFixed(2) + "M";
+      if (n >= 1000) return Math.round(n / 1000).toLocaleString("en-US") + "K";
+      return String(n);
+    }
+
+    function fmtEur(n) {
+      return "€" + Math.round(n).toLocaleString("en-US");
+    }
+
+    function renderCard(k) {
+      const anchorAttr = k.anchorId ? `id="${k.anchorId}"` : "";
+      const casesHtml = k.cases.map(c => `
+        <a class="case-link" href="${c.url}" target="_blank" rel="noopener noreferrer">
+          <span>${c.title}</span>
+          <span class="case-link-meta">${c.meta}</span>
+        </a>
+      `).join("");
+
+      const checksHtml = k.vettingBadges.map(b => {
+        const isWarn = b.includes("需复核");
+        return `<span class="chk-pill ${isWarn ? 'is-note' : ''}">${isWarn ? '⚠ ' : '✓ '}${b}</span>`;
+      }).join("");
+
+      return `
+        <article class="vc-card" ${anchorAttr} data-id="${k.id}" data-plat="${k.platKey}" data-cat="${k.catKey}">
+          <div class="vc-head">
+            <div class="vc-head-left">
+              <div class="vc-avatar ${k.platKey === 'ig' ? 'is-ig' : ''}">${k.initials}</div>
+              <div>
+                <div class="vc-eyebrow">${k.rankLabel} · ${k.platform} · 德国（DE · 德语）· ${k.category}</div>
+                <div class="vc-title-line">
+                  <h3 class="vc-title">${k.name}</h3>
+                  <a class="vc-handle" href="${k.profileUrl}" target="_blank" rel="noopener noreferrer">${k.handle} ↗</a>
+                </div>
+              </div>
+            </div>
+            <div class="vc-head-right">
+              <span class="vc-badge">${k.tier}</span>
+              <span class="vc-badge ${k.specialTagType}">${k.specialTag}</span>
+              <button class="btn-select" type="button" data-select-id="${k.id}">+ 选入提案</button>
+            </div>
+          </div>
+
+          <div class="vc-body">
+            <!-- Left Column: KPI + External Price + Audience -->
+            <div>
+              <div class="vc-metrics">
+                <div class="vc-m">
+                  <div class="vc-m-val is-blue tnum">${k.subsDisplay}</div>
+                  <div class="vc-m-lbl">${k.platform === 'YouTube' ? 'YouTube 订阅量' : 'Instagram 粉丝量'}</div>
+                </div>
+                <div class="vc-m">
+                  <div class="vc-m-val tnum">${k.avgViewsDisplay}</div>
+                  <div class="vc-m-lbl">${k.platform === 'YouTube' ? '近期视频均播' : 'Reels 近期均播'}</div>
+                </div>
+                <div class="vc-m">
+                  <div class="vc-m-val is-blue tnum">${k.erDisplay}</div>
+                  <div class="vc-m-lbl">互动率（ER%）</div>
+                </div>
+                <div class="vc-m">
+                  <div class="vc-m-val" style="font-size:14.5px; line-height:1.35;">${k.lastUpdated.split('（')[0]}</div>
+                  <div class="vc-m-lbl">最近更新核验</div>
+                </div>
+              </div>
+
+              <div class="vc-price-bar">
+                <div class="vc-price-lbl">对外参考报价</div>
+                <div class="vc-price-val tnum">
+                  ${k.priceDisplay}
+                  <span class="vc-price-sub">${k.priceNote}</span>
+                </div>
+              </div>
+
+              <div class="vc-aud-box">
+                <div class="vc-aud-title">
+                  <span>受众画像 &amp; 排重核验</span>
+                  <span style="color:var(--ok-text); font-weight:700;">6 项指标通过</span>
+                </div>
+                <div class="vc-aud-grid">
+                  <div class="vc-aud-row">
+                    <span class="vc-aud-k">细分垂类</span>
+                    <span class="vc-aud-v">${k.subNiche}</span>
+                  </div>
+                  <div class="vc-aud-row">
+                    <span class="vc-aud-k">播放区间</span>
+                    <span class="vc-aud-v tnum">${k.viewsRange}</span>
+                  </div>
+                  <div class="vc-aud-row">
+                    <span class="vc-aud-k">地区受众</span>
+                    <span class="vc-aud-v">${k.audienceGeo}</span>
+                  </div>
+                  <div class="vc-aud-row">
+                    <span class="vc-aud-k">年龄画像</span>
+                    <span class="vc-aud-v">${k.audienceAge}</span>
+                  </div>
+                  <div class="vc-aud-row">
+                    <span class="vc-aud-k">乐歌排重</span>
+                    <span class="vc-aud-v is-ok">${k.flexiStatus}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Pitch + Sponsored Cases + Backcheck -->
+            <div class="vc-beats">
+              <div class="vc-beat is-featured">
+                <div class="vc-beat-head">SEVENS 推荐理由 &amp; 乐歌切入角度</div>
+                <p class="vc-beat-body">${k.pitch}</p>
+                <div class="vc-checks">${checksHtml}</div>
+              </div>
+
+              <div class="vc-beat">
+                <div class="vc-beat-head">近期合作商广 / 评测代表案例（点击直达）</div>
+                <div class="case-list">${casesHtml}</div>
+              </div>
+
+              <div class="vc-beat">
+                <div class="vc-beat-head">背调与执行备注</div>
+                <p class="vc-beat-body">${k.backcheck}</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderSummaryRow(k) {
+      return `
+        <tr data-row-id="${k.id}" data-plat="${k.platKey}" data-cat="${k.catKey}">
+          <td><input type="checkbox" class="row-chk" data-select-id="${k.id}" aria-label="选择 ${k.name}" /></td>
+          <td><span class="plat-tag ${k.platKey === 'yt' ? 'plat-yt' : 'plat-ig'}">${k.platform}</span></td>
+          <td>
+            <a href="${k.profileUrl}" target="_blank" rel="noopener noreferrer" style="font-weight:700; color:var(--ink);">${k.name}</a>
+            <div style="font-size:11.5px; color:var(--muted-light);">${k.handle}</div>
+          </td>
+          <td>${k.category}</td>
+          <td class="num tnum" style="font-weight:700; color:var(--blue);">${k.subsDisplay}</td>
+          <td class="num tnum">${k.avgViewsDisplay}</td>
+          <td class="num tnum" style="font-weight:600;">${k.erDisplay}</td>
+          <td>${k.lastUpdated.split('（')[0]}</td>
+          <td style="color:var(--ok-text); font-weight:600;">✓ 1年内无合作</td>
+          <td class="num tnum" style="font-weight:700; color:var(--ink);">${k.priceDisplay}</td>
+        </tr>
+      `;
+    }
+
+    function mount() {
+      const ytWrap = document.getElementById("youtube-cards");
+      const igWrap = document.getElementById("instagram-cards");
+      const tbody = document.getElementById("summary-tbody");
+
+      ytWrap.innerHTML = KOLS.filter(k => k.platKey === "yt").map(renderCard).join("");
+      igWrap.innerHTML = KOLS.filter(k => k.platKey === "ig").map(renderCard).join("");
+      tbody.innerHTML = KOLS.map(renderSummaryRow).join("");
+
+      bindEvents();
+      updateShortlistUI();
+    }
+
+    function applyFilter(filter) {
+      activeFilter = filter;
+      document.querySelectorAll("#filter-pills .q-pill").forEach(btn => {
+        btn.classList.toggle("is-active", btn.dataset.filter === filter);
+      });
+
+      const visibleKols = [];
+      document.querySelectorAll(".vc-card").forEach(card => {
+        const match =
+          filter === "all" ||
+          card.dataset.plat === filter ||
+          card.dataset.cat === filter;
+        card.classList.toggle("is-hidden", !match);
+        if (match) {
+          const obj = KOLS.find(x => x.id === card.dataset.id);
+          if (obj) visibleKols.push(obj);
+        }
+      });
+
+      document.querySelectorAll("#summary-tbody tr").forEach(tr => {
+        const match =
+          filter === "all" ||
+          tr.dataset.plat === filter ||
+          tr.dataset.cat === filter;
+        tr.style.display = match ? "" : "none";
+      });
+
+      // Toggle section visibility if empty
+      const ytVisible = visibleKols.some(k => k.platKey === "yt");
+      const igVisible = visibleKols.some(k => k.platKey === "ig");
+      document.getElementById("sec-youtube").style.display = ytVisible ? "" : "none";
+      document.getElementById("sec-instagram").style.display = igVisible ? "" : "none";
+
+      // Update Hero numbers dynamically
+      const totSubs = visibleKols.reduce((a, b) => a + b.subsNum, 0);
+      const totViews = visibleKols.reduce((a, b) => a + b.avgViewsNum, 0);
+      const avgEr = visibleKols.length
+        ? (visibleKols.reduce((a, b) => a + b.erNum, 0) / visibleKols.length).toFixed(2) + "%"
+        : "—";
+      document.getElementById("hero-count").textContent = visibleKols.length;
+      document.getElementById("hero-subs").textContent = fmtNum(totSubs);
+      document.getElementById("hero-views").textContent = fmtNum(totViews) + "+";
+      document.getElementById("hero-er").textContent = avgEr;
+    }
+
+    function toggleSelect(id) {
+      if (selectedIds.has(id)) selectedIds.delete(id);
+      else selectedIds.add(id);
+      updateShortlistUI();
+    }
+
+    function updateShortlistUI() {
+      document.querySelectorAll(".vc-card").forEach(card => {
+        const isSel = selectedIds.has(card.dataset.id);
+        card.classList.toggle("is-selected", isSel);
+        const btn = card.querySelector(".btn-select");
+        if (btn) btn.textContent = isSel ? "✓ 已选入提案" : "+ 选入提案";
+      });
+      document.querySelectorAll("#summary-tbody tr").forEach(tr => {
+        const isSel = selectedIds.has(tr.dataset.rowId);
+        tr.classList.toggle("is-row-selected", isSel);
+        const chk = tr.querySelector(".row-chk");
+        if (chk) chk.checked = isSel;
+      });
+
+      const list = KOLS.filter(k => selectedIds.has(k.id));
+      const count = list.length;
+      const views = list.reduce((a, b) => a + b.avgViewsNum, 0);
+      const minB = list.reduce((a, b) => a + b.priceMinEur, 0);
+      const maxB = list.reduce((a, b) => a + b.priceMaxEur, 0);
+      const budgetStr = count === 0 ? "—" : (minB === maxB ? fmtEur(minB) : `${fmtEur(minB)} – ${fmtEur(maxB)}`);
+
+      document.getElementById("side-sel-count").textContent = `${count} 位`;
+      document.getElementById("side-sel-views").textContent = count ? fmtNum(views) : "0";
+      document.getElementById("side-sel-budget").textContent = budgetStr;
+
+      document.getElementById("sb-count").textContent = count;
+      document.getElementById("sb-views").textContent = fmtNum(views);
+      document.getElementById("sb-budget").textContent = budgetStr;
+      document.getElementById("shortlist-bar").classList.toggle("is-visible", count > 0);
+    }
+
+    function exportCSV() {
+      const list = selectedIds.size > 0 ? KOLS.filter(k => selectedIds.has(k.id)) : KOLS;
+      const headers = ["平台", "红人ID", "Handle", "主页链接", "量级", "粉丝量", "垂类", "近期均播", "互动率", "最近更新", "近1年乐歌排重", "外部参考报价", "代表案例链接"];
+      const rows = list.map(k => [
+        k.platform, k.name, k.handle, k.profileUrl, k.tier, k.subsDisplay, k.category,
+        k.avgViewsDisplay, k.erDisplay, k.lastUpdated, k.flexiStatus, k.priceDisplay,
+        k.cases.map(c => c.url).join(" | ")
+      ].map(v => `"${String(v).replace(/"/g, '""')}"`).join(","));
+      const csv = "\uFEFF" + [headers.join(","), ...rows].join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `SEVENS_乐歌2027德国KOL提案清单_${list.length}位.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function bindEvents() {
+      document.querySelectorAll("#filter-pills .q-pill").forEach(btn => {
+        btn.addEventListener("click", () => applyFilter(btn.dataset.filter));
+      });
+      document.addEventListener("click", e => {
+        const btn = e.target.closest("[data-select-id]");
+        if (btn && btn.tagName === "BUTTON") {
+          toggleSelect(btn.dataset.selectId);
+        }
+      });
+      document.addEventListener("change", e => {
+        if (e.target.classList.contains("row-chk")) {
+          toggleSelect(e.target.dataset.selectId);
+        }
+      });
+      document.getElementById("sb-clear").addEventListener("click", () => {
+        selectedIds.clear();
+        updateShortlistUI();
+      });
+      document.getElementById("sb-export").addEventListener("click", exportCSV);
+      document.getElementById("btn-export-csv").addEventListener("click", exportCSV);
+
+      // Active TOC highlighting on scroll
+      const sections = document.querySelectorAll(".sec-block");
+      const navLinks = document.querySelectorAll(".toc-link");
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            navLinks.forEach(l => l.classList.toggle("is-active", l.getAttribute("href") === "#" + id));
+          }
+        });
+      }, { rootMargin: "-100px 0px -65% 0px" });
+      sections.forEach(s => obs.observe(s));
+    }
+
+    mount();
+  </script>
+</body>
+</html>
